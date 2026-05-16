@@ -1,0 +1,5 @@
+1. **Scope & Scale:** Are we building a simple desktop app, a complex web application, or a mobile-first solution? This dictates the tech stack.
+2. **Integrations:** Do you need this system to connect with other software (like QuickBooks for accounting, or Salesforce for CRM)?Do you want to learn a mix of traditional methods (BRD) alongside modern Agile (User Stories), or focus strictly on one?
+3. **Database:** Do you have a preferred database system (e.g., MySQL, PostgreSQL), or should I choose one based on the project requirements?
+4. **User Roles:** Besides "Admin" and "User", are there other specific roles we need to define (e.g., Manager, Technician, Customer)?
+5. **Deployment:** Where will this application be hosted (e.g., local server, cloud platforms like AWS/Azure/GCP)?  
